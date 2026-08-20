@@ -1,0 +1,12 @@
+Type=X-GNOME-Metatheme
+[Desktop Entry]
+Name=Gruvbox
+Comment=An Flat Gtk+ theme based on Elegant Design
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Gruvbox
+MetacityTheme=Gruvbox
+IconTheme=Gruvbox
+CursorTheme=Gruvbox-cursors
+ButtonLayout=close,minimize,maximize:menu
